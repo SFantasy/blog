@@ -24,8 +24,6 @@ https://npmcharts.com/compare/styled-components,@emotion/core,jss,emotion,tailwi
 
 <sup>Almost</sup> 所有的 CSS-in-JS 方案都会生成唯一的 CSS classname
 
-![[Pasted image 20210708141257.png]]
-
 当然，此特性当以 CSS Modules 为代表。
 
 classname 的生成规则，对于每个框架而言都不一样，例如，Emotion 的 classname 是通过 `css-${hash}` 的规则生成的，而 styled-components 的生成规则则是：
@@ -97,7 +95,9 @@ const Header = () => <div className={header}>WTF</div>;
 像 Emotion 这样的方案，还开始支持了作为 props 的方式进行传入
 
 ```js
+{% raw %}
 const Header = () => <div css={{ fontSize: '12px' }}>WTF</div>;
+{% endraw %}
 ```
 
 这种方式似乎和被我们唾弃的 `inline style` 是一样的，而实际上几乎当前还存活着的 CSS-in-JS 方案，都不会最终生成 `inline style`。
