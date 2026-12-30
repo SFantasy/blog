@@ -22,7 +22,7 @@ Source map应该是最先应用于JavaScript的技术。（关于这一点并没
 
 下图为在Chrome中开启sourcemap调试选项：
 
-![sourcemap](http://fantasyshao-blog.qiniudn.com/toggle-sourcemap.png)
+![sourcemap]({{ '/media/img/sourcemap/toggle-sourcemap.png' | relative_url }})
 
 有趣的是有一个名为[Sourcemap](http://www.sourcemap.com/)的网站，提供的是商品运送、物流线路的自动可视化服务。
 
@@ -78,11 +78,11 @@ Source map应该是最先应用于JavaScript的技术。（关于这一点并没
 
 在开启了sourcemap后审查元素可以看到，在Dev tools中的地址即为Sass文件：
 
-![sass-sourcemap](http://fantasyshao-blog.qiniudn.com/sass-sourcemap.png)
+![sass-sourcemap]({{ '/media/img/sourcemap/sass-sourcemap.png' | relative_url }})
 
 点击后就可以看到Sass的源码：
 
-![sass-sourcemap-2](http://fantasyshao-blog.qiniudn.com/sass-sourcemap-2.png)
+![sass-sourcemap-2]({{ '/media/img/sourcemap/sass-sourcemap-2.png' | relative_url }})
 
 如果在开启CSS Source map的时候勾选了下方的"Auto-reload generated CSS"选项就可以在浏览器里修改上图中的Sass进行直接进行调试了
 
@@ -92,11 +92,11 @@ CoffeeScript默认生成的代码是不带sourcemap的，因此要在编译的�
 
 平时在浏览器中打断点调试JavaScript都是在Dev Tools的source中找到js文件，然后开始调试。但是使用Coffee生成的JavaScript代码直接打断点是无效的，因为实际上我们的断点会打到对应的CoffeeScript代码中：
 
-![coffee-sourcemap](http://fantasyshao-blog.qiniudn.com/coffee-sourcemap.png)
+![coffee-sourcemap]({{ '/media/img/sourcemap/coffee-sourcemap.png' | relative_url }})
 
 点击Breakpoints就会自动跳转到相应的CoffeeScript代码：
 
-![coffee-sourcemap-2](http://fantasyshao-blog.qiniudn.com/coffee-sourcemap-2.png)
+![coffee-sourcemap-2]({{ '/media/img/sourcemap/coffee-sourcemap-2.png' | relative_url }})
 
 于是乎，就可以欢快的开始调试CoffeeScript了。
 

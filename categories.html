@@ -17,7 +17,7 @@ comments: false
 <div class="page-main">
 <h2>{{ page.title }}</h2>
 {% for cat in site.categories %}
-  <h3 class="category" id="{{ cat[0] }}-ref">{{ cat[0] }}</h2>
+  <h3 class="category" id="{{ cat[0] }}-ref">{{ cat[0] }}</h3>
   <ul>
     {% for post in cat[1] %}
       <li class="post-items"><a href="{{ post.url | relative_url }}">{{post.title}}</a></li>

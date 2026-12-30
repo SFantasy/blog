@@ -47,13 +47,13 @@ var OAUTH_URL = [
 
 这里面有不少参数，比较重要的就是里面的`url`和`onNavigationsStateChange`。前者即我们需要访问的授权页，后者是用来监听 URL 改变的方法，这在稍后会需要用到。
 
-![](http://7b1ff1.com1.z0.glb.clouddn.com/oauth1.png)
+![]({{ '/media/img/RNOAuth/oauth1.png' | relative_url }})
 
 ## 获取 Code
 
 OAuth2 的流程在此之后会跳转到填写的回调页：
 
-![](http://7b1ff1.com1.z0.glb.clouddn.com/oauth2.png)
+![]({{ '/media/img/RNOAuth/oauth2.png' | relative_url }})
 
 在回调页的 URL 中会添加一个参数名为`code`的值：`redirect_uri/?code=CODE`
 

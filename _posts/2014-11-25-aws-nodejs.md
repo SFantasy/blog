@@ -77,7 +77,7 @@ pm2 start ./bin/www
 
 这样就可以通过`npm start`来运行我们的项目了，如果使用项目默认的3000端口的话就可以直接运行：
 
-![aws-riki](http://fantasyshao-blog.qiniudn.com/aws-riki.png)
+![aws-riki]({{ '/media/img/aws/aws-riki.png' | relative_url }})
 
 ## Nginx
 
@@ -89,7 +89,7 @@ sudo apt-get install nginx
 
 安装完后Nginx就已经启动了，访问EC2的public IP可以看到如下界面：
 
-![aws-nginx](http://fantasyshao-blog.qiniudn.com/aws-nginx.png)
+![aws-nginx]({{ '/media/img/aws/aws-nginx.png' | relative_url }})
 
 接下来需要修改Nginx的配置文件才能将3000端口转发到Nginx的80端口上，配置文件默认是在`/etc/nginx/nginx.conf`：
 
@@ -112,6 +112,6 @@ server {
 
 于是乎，我们就可以直接通过IP访问Riki了：
 
-![aws-riki](http://fantasyshao-blog.qiniudn.com/aws-riki-2.png)
+![aws-riki]({{ '/media/img/aws/aws-riki-2.png' | relative_url }})
 
 至此，一个简单的Node.js的应用就已经部署好了。对在EC2上的部署过程有任何疑问都可以与我交流。

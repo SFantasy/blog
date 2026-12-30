@@ -10,7 +10,7 @@ category: Writing
 
 最近正在准备在 [Gitbook](https://gitbook.io) 上编写自己的第二本开源书籍，主要是关于 React 的，于是突然想到去 GitBook 上看看之前写的[《Node.js 实战》](https://sfantasy.gitbooks.io/node-in-action/content/zh//)的阅读数据，以下是近一年的访问数据：
 
-![Node.js实战浏览量](http://7b1ff1.com1.z0.glb.clouddn.com/node-in-action-visit.png)
+![Node.js实战浏览量]({{ '/media/img/node-in-action-visit.png' | relative_url }})
 
 这个数据在我自己看来是十分满意的，在没有任何宣传的前提下，一年时间内UV 达到了4251，而一个月之内的 PV 也在2000左右。之后也会逐渐更新这本书中的内容，并适量添加一些新的内容、章节，跟上技术进步的节奏。
 

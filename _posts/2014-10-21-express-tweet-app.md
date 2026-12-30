@@ -21,7 +21,7 @@ Express可谓是Node.js领域Web开发最常用的框架了，之前做微信公
 
 在WebStorm中新建项目的时候，可以选择Express项目：
 
-![WebStorm](http://fantasyshao-blog.qiniudn.com/express-1.png)
+![WebStorm]({{ '/media/img/express-1.png' | relative_url }})
 
 其实WebStorm使用的就是[express-generator](https://github.com/expressjs/generator)生成Express的项目，使用express-generator命令行也可以同样生成所需的目录结构：
 
