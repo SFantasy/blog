@@ -6,20 +6,18 @@
 <body>
     <header class="post-nav">
         <a href="{{ '/' | relative_url }}" class="brand">Fantasy</a>
-        <a href="{{ '/about' | relative_url }}" class="link">About</a>
-        <a href="{{ '/archive' | relative_url }}" class="link">Archive</a>
-        <a href="{{ '/categories' | relative_url }}" class="link">Category</a>
+        <nav class="nav-links">
+            <a href="{{ '/categories' | relative_url }}" class="link">Category</a>
+            <a href="{{ '/archive' | relative_url }}" class="link">Archive</a>
+            <a href="{{ '/about' | relative_url }}" class="link">About</a>
+        </nav>
     </header>
     <section class="post-content" itemscope itemtype="http://schema.org/Article">
     <h1 itemprop="name">{{ page.title }}</h1>
     <div class="post-info">
-        <date title="{{ page.date | date_to_xmlschema }}" datetime="{{ page.date | date_to_xmlschema }}" pubdate>
-            <span>{{ page.date | date: '%B' }}</span>
-            <span>{{ page.date | date: '%d' }}</span>
-            <span>{{ page.date | date: '%Y' }}</span>
-        </date>, Category:
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
         {% for cat in page.categories %}
-            <a href="{{ '/categories' | relative_url }}#{{ cat }}-ref" title="{{ cat }}" rel="category tag">{{ cat }}</a>
+            · <a href="{{ '/categories' | relative_url }}#{{ cat }}-ref" title="{{ cat }}" rel="category tag">{{ cat }}</a>
         {% endfor %}
     </div>
     <div class="article-content" itemprop="articleBody">
@@ -29,10 +27,10 @@
 </section>
 <nav class="post-pagination">
   {% if page.previous %}
-    <a href="{{ page.previous.url | relative_url }}" rel="prev" title="{{ page.previous.title }}">&larr; Previous：《{{ page.previous.title }}》</a>
+    <a href="{{ page.previous.url | relative_url }}" rel="prev" title="{{ page.previous.title }}">&larr; {{ page.previous.title }}</a>
   {% endif %}
   {% if page.next %}
-    <a href="{{ page.next.url | relative_url }}" rel="next" title="{{ page.next.title }}">Next：《{{ page.next.title }}》&rarr;</a>
+    <a href="{{ page.next.url | relative_url }}" rel="next" title="{{ page.next.title }}">{{ page.next.title }} &rarr;</a>
   {% endif %}
 </nav>
 <div class="post-bottom-area">

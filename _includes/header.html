@@ -1,10 +1,10 @@
-<div style="background-size: cover; background-position: center center; height: 420px; background-image: url('{{ '/media/img/header.jpg' | relative_url }}');"></div>
+<div class="hero" style="background-image: url('{{ '/media/img/header.jpg' | relative_url }}');"></div>
 <header class="header">
   <h1 class="name"><a href="{{ '/' | relative_url }}">Fantasy</a></h1>
-  <h2 class="desc">Programming & Thinking</h2>
-  <div class="links">
-    <a href="{{ '/categories' | relative_url }}">Category</a> ·
-    <a href="{{ '/archive' | relative_url }}">Archive</a> ·
+  <p class="desc">Programming & Thinking</p>
+  <nav class="links">
+    <a href="{{ '/categories' | relative_url }}">Category</a>
+    <a href="{{ '/archive' | relative_url }}">Archive</a>
     <a href="{{ '/about' | relative_url }}">About</a>
-  </div>
+  </nav>
 </header>

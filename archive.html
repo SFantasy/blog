@@ -17,7 +17,7 @@ comments: false
         <ul>
     {% endif %}
 
-    <li class="post-items"><span>{{ post.date | date: "%B-%e" }}</span> &raquo;
+    <li class="post-items"><span>{{ post.date | date: "%m-%d" }}</span>
       <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
     </li>
 
