@@ -40,7 +40,7 @@ module.exports = function () {
 }
 ```
 
-假定上述文件保存为[`a.js`](/examples/browserify/a.js)，那么就可以在其他模块中像这样引用并执行该模块：
+假定上述文件保存为[`a.js`]({{ '/examples/browserify/' | relative_url }}a.js)，那么就可以在其他模块中像这样引用并执行该模块：
 
 ```
 var a = require('./a')();
@@ -58,7 +58,7 @@ exports.b = function () {
 }
 ```
 
-假定上述代码保存为[`log.js`](/examples/browserify/log.js)，那么就可以像这样引用并使用：
+假定上述代码保存为[`log.js`]({{ '/examples/browserify/' | relative_url }}log.js)，那么就可以像这样引用并使用：
 
 ```
 var log = require('./log');
@@ -81,7 +81,7 @@ log.b(); // Module b
 browserify a.js -o a-browserified.js
 ```
 
-[点此查看生成后的`a-browserified.js`](/examples/browserify/a-browserified.js)
+[点此查看生成后的`a-browserified.js`]({{ '/examples/browserify/' | relative_url }}a-browserified.js)
 
 此后，我们就可以通过`script`标签引入经过Browserify后的JavaScript文件了，当然在项目开发中我们不可能这样一个个去生成适用于浏览器端的JavaScript代码。
 

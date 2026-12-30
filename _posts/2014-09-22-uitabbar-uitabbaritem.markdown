@@ -8,7 +8,7 @@ comments: true
 category: iOS
 ---
 
-几天前，我又开始了学习iOS开发的历程。（之前用Objective-C开发过一个简单的App，可以在此阅读与之相关的文章：[开发Musiculator](http://blog.fantasy.codes/objective-c/2014/01/19/ios-dev-markdown/)
+几天前，我又开始了学习iOS开发的历程。（之前用Objective-C开发过一个简单的App，可以在此阅读与之相关的文章：[开发Musiculator]({{ '/ios/2014/01/19/ios-dev-markdown/' | relative_url }})
 
 这次我准备开发一个微博的客户端，基于TabBar。因此需要自定义UITabBar以及UITabBarItem。
 

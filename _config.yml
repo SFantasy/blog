@@ -6,8 +6,8 @@ email: fantasyshao@icloud.com
 lang: zh-CN
 timezone: Asia/Shanghai
 
-url: https://blog.fantasy.codes
-baseurl: ""
+url: https://sfantasy.github.io
+baseurl: /blog
 permalink: /:categories/:year/:month/:day/:title/
 
 paginate: 10

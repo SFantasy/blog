@@ -1,6 +1,6 @@
 # Blog
 
-个人博客：[blog.fantasy.codes](https://blog.fantasy.codes)
+个人博客：[sfantasy.github.io/blog](https://sfantasy.github.io/blog/)
 
 站点基于 Jekyll，通过 GitHub Pages 从 `gh-pages` 分支发布。
 
@@ -15,7 +15,7 @@ npm run css
 bundle exec jekyll serve --watch
 ```
 
-本地预览地址是 [http://127.0.0.1:4000](http://127.0.0.1:4000)。
+本地预览地址是 [http://127.0.0.1:4000/blog/](http://127.0.0.1:4000/blog/)。
 
 样式源文件是 `media/scss/fantasy_v2.scss`。修改后执行 `npm run css`，或用 `npm run css:watch` 持续编译。
 

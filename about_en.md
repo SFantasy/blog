@@ -4,7 +4,7 @@ layout: page
 comments: true
 ---
 
-*[中文版本](/about/)*
+*[中文版本]({{ '/about/' | relative_url }})*
 
 Welcome to visit my blog.
 

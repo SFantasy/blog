@@ -23,49 +23,49 @@ categories: Fresh
 
 先来看这个系统的Home Screen:
 
-<img src="../media/img/home.jpg" width="225" height="400"></img>
+<img src="{{ '/media/img/' | relative_url }}home.jpg" width="225" height="400"></img>
 
 这个界面还是蛮漂亮的, 色彩也很有Ubuntu的特点, 不过那圈圈里的14 tweets received是硬编码进去的...略搓
 
 App界面:
 
-<img src="../media/img/app.jpg" width="225" height="400"></img>
+<img src="{{ '/media/img/' | relative_url }}app.jpg" width="225" height="400"></img>
 
 遗憾的是Available for download里的app还不能下载.
 
 侧边栏选择App：
 
-<img src="../media/img/homee.jpg" width="225" height="400"></img>
+<img src="{{ '/media/img/' | relative_url }}homee.jpg" width="225" height="400"></img>
 
 这个功能很好，而且与GNOME的Desktop版很像.
 
 Game:
 
-<img src="../media/img/game.jpg" width="400" height="225"></img>
+<img src="{{ '/media/img/' | relative_url }}game.jpg" width="400" height="225"></img>
 
 系统原有的一个游戏, Ski Safari, 只是不能玩……这点有点坑爹> <
 
 Gallery:
 
-<img src="../media/img/gallery.jpg" width="225" height="400"></img>
+<img src="{{ '/media/img/' | relative_url }}gallery.jpg" width="225" height="400"></img>
 
 浏览器:
 
-<img src="../media/img/browser.jpg" width="225" height="400"></img>
+<img src="{{ '/media/img/' | relative_url }}browser.jpg" width="225" height="400"></img>
 
 Gmail：
 
-<img src="../media/img/gmail.jpg" width="225" height="400"></img>
+<img src="{{ '/media/img/' | relative_url }}gmail.jpg" width="225" height="400"></img>
 
 键盘：
 
-<img src="../media/img/keyboard.jpg" width="400" height="225"></img>
+<img src="{{ '/media/img/' | relative_url }}keyboard.jpg" width="400" height="225"></img>
 
 不得不说这个键盘亦是一个败笔……太小而两边的空白太多(难道是因为是平板的原因?!)
 
 发现的一个Bug:
 
-<img src="../media/img/bug.jpg" width="225" height="400"></img>
+<img src="{{ '/media/img/' | relative_url }}bug.jpg" width="225" height="400"></img>
 
 在切换的时候, 发现键盘不会自动移下去而要手动拨下去.
 
