@@ -1,20 +1,39 @@
 # Blog
 
-Welcome to visit my blog: [blog.fantasy.codes](http://blog.fantasy.codes)
+个人博客：[blog.fantasy.codes](https://blog.fantasy.codes)
 
-The blog is powered by Jekyll and GitHub Pages.
+站点基于 Jekyll，通过 GitHub Pages 从 `gh-pages` 分支发布。
 
-If you like the theme or want to create a blog as mine, just clone it and push the codes to your own remote repository.
+## 本地运行
 
-## Run locally
+需要 Ruby 3.2+、Bundler，以及 Node.js 20+。
 
+```bash
+bundle install
+npm install
+npm run css
+bundle exec jekyll serve --watch
 ```
-git clone git@github.com:SFantasy/blog.git
-cd blog
-jekyll serve --watch
+
+本地预览地址是 [http://127.0.0.1:4000](http://127.0.0.1:4000)。
+
+样式源文件是 `media/scss/fantasy_v2.scss`。修改后执行 `npm run css`，或用 `npm run css:watch` 持续编译。
+
+完整构建：
+
+```bash
+npm run build
 ```
+
+## 目录
+
+- `_posts/`：已发布文章
+- `_drafts/`：草稿
+- `_layouts/`、`_includes/`：页面模板
+- `media/`：样式、图片和站点图标
+- `examples/`：文章中引用的示例代码
 
 ## License
 
-* Codes licensed under the [MIT license](LICENSE)
-* Blog contents licensed under [CC BY-3.0](http://creativecommons.org/licenses/by/3.0/)
+- 代码使用 [MIT license](LICENSE)
+- 文章内容使用 [CC BY-3.0](http://creativecommons.org/licenses/by/3.0/)

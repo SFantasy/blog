@@ -18,8 +18,8 @@ body {
 $BLUE: #61dafb;
 
 @mixin respond-to($breakpoint) {
-  @media only screen and (max-width: $breakpoint + px) {
-    @content
+  @media only screen and (max-width: #{$breakpoint}px) {
+    @content;
   }
 }
 
@@ -160,7 +160,7 @@ $BLUE: #61dafb;
     background-size: cover;
     background-position: center center;
     height: 320px;
-    background-image: url('https://drscdn.500px.org/photo/107924581/m%3D2048/14f372d3de264b9bcd796e42590db6f3')
+    background-image: url('/media/img/header.jpg')
   }
 
   a {
@@ -229,6 +229,8 @@ $BLUE: #61dafb;
 
   .article-content {
     font-size: 1.1rem;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 
     p {
       font-family: Georgia, 'Times New Roman', Times, serif;
@@ -250,7 +252,7 @@ $BLUE: #61dafb;
       border: 1px solid #f2f2f0;
       background-color: #f9f9f9;
       font-size: 1rem;
-      overflow: hidden;
+      overflow-x: auto;
       word-wrap: break-word;
       padding: 3px 5px;
       border-radius: 3px;
