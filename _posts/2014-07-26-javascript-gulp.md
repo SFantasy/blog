@@ -8,7 +8,7 @@ description: 使用gulp.js实现前端自动化任务运行
 comments: true
 ---
 
-在去年的时候，曾经写过一篇博客介绍Grunt: [GruntJS初体验](http://blog.fantasy.codes/javascript/2013/11/07/gruntjs-start-up/)，以及当时使用的时候遇到的一些问题。
+在去年的时候，曾经写过一篇博客介绍Grunt: [GruntJS初体验]({{ '/javascript/2013/11/07/gruntjs-start-up/' | relative_url }})，以及当时使用的时候遇到的一些问题。
 
 不过从那之后，就一直听说有一个更好用的Task runner -- [gulp](http://gulpjs.com)。尽管现在才使用有点落伍了，但是还是想分享一下使用gulp轻松而愉快的经历。
 

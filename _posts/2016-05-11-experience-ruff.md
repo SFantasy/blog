@@ -17,15 +17,15 @@ Ruff 给出的口号是「现代 JavaScript 开发硬件」，作为一名每天
 
 Ruff 的包装
 
-![ruff-box](/media/img/ruff/ruff-box.jpg)
+![ruff-box]({{ '/media/img/ruff/' | relative_url }}ruff-box.jpg)
 
 开发板
 
-![ruff-board](/media/img/ruff/ruff.jpg)
+![ruff-board]({{ '/media/img/ruff/' | relative_url }}ruff.jpg)
 
 附赠的套件
 
-![ruff-things](/media/img/ruff/ruff-things.jpg)
+![ruff-things]({{ '/media/img/ruff/' | relative_url }}ruff-things.jpg)
 
 ## 开始使用
 
@@ -44,13 +44,13 @@ export PATH="$PATH:$RUFF_HOME/bin"
 
 整个过程很类似创建 Node.js 项目：
 
-![ruff-create](/media/img/ruff/ruff-create.png)
+![ruff-create]({{ '/media/img/ruff/' | relative_url }}ruff-create.png)
 
 ### 连接设备
 
 插入数据线的时候总觉得要把板子给摁破
 
-![ruff-connect](/media/img/ruff/ruff-connect.jpg)
+![ruff-connect]({{ '/media/img/ruff/' | relative_url }}ruff-connect.jpg)
 
 ### 连接 WiFi
 
@@ -58,7 +58,7 @@ export PATH="$PATH:$RUFF_HOME/bin"
 
 在连接的时候不知道什么原因，一直在打点：
 
-![ruff-wifi](/media/img/ruff/ruff-wifi.png)
+![ruff-wifi]({{ '/media/img/ruff/' | relative_url }}ruff-wifi.png)
 
 但是再打开一个 Tab 使用 rap scan 命令证实实际上已经连接上了。
 
@@ -91,7 +91,7 @@ rap deploy -s
 
 在几秒钟之后，应用就已经部署到 Ruff 的开发板上了，可以看到右侧的红灯已经被点亮了：
 
-![ruff-red](/media/img/ruff/ruff-red.jpg)
+![ruff-red]({{ '/media/img/ruff/' | relative_url }}ruff-red.jpg)
 
 ### 添加模块
 
@@ -113,7 +113,7 @@ rap layout --visual
 
 会在浏览器中弹出一个页面教你如何接线，这还是十分方便的:
 
-![ruff-layout](/media/img/ruff/ruff-layout.png)
+![ruff-layout]({{ '/media/img/ruff/' | relative_url }}ruff-layout.png)
 
 Rap Registry 中可以照着型号找到对应的 LCD API: [Rap Registry](https://rap.ruff.io/raps/116)
 
@@ -133,7 +133,7 @@ $('#button').on('release', function () {
 
 Deploy 后运行成功！
 
-![ruff-lcd](/media/img/ruff/ruff-lcd.jpg)
+![ruff-lcd]({{ '/media/img/ruff/' | relative_url }}ruff-lcd.jpg)
 
 总的来说，Ruff 的使用体验还是非常不错的：
 

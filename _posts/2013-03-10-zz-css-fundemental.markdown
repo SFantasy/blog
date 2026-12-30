@@ -42,7 +42,7 @@ categories: CSS
 
 这些就是所谓的"盒模型"啦.
 
-![Box Model](../media/img/css_boxmodel.png)
+![Box Model]({{ '/media/img/' | relative_url }}css_boxmodel.png)
 
 跟节点(node)一样，盒形成了一个树形结构，通常这些结构被称作"渲染树(render tree)"
 
@@ -53,13 +53,13 @@ categories: CSS
 基本的个是化上下文有两种：块格式化上下文(block formatting context)和行内格式化上下文(inline formatting context)
 
 block formatting context就是传说中的BFC啦. 你一定听过这个很高端的名词吧.
-![BFC](../media/img/bfc.png)
+![BFC]({{ '/media/img/' | relative_url }}bfc.png)
 
 简单来说，BFC和IFC的区别是，BFC里面的元素是沿着竖直方向排列的，而IFC里的元素则是水平方向.
 (事实上这还跟语言文字本地化设置有关，咱本文中暂且不表)
 
 页面的最外层，也就是浏览器的网页绘制区域，是一个BFC.
-![bfcifc](../media/img/bfcifc.png)
+![bfcifc]({{ '/media/img/' | relative_url }}bfcifc.png)
 
 盒子会根据它所对应的节点的子节点display性质来决定自己是BFC还是IFC.
 
@@ -79,10 +79,10 @@ block formatting context就是传说中的BFC啦. 你一定听过这个很高端
     </div>
 
 然而问题出来啦，inline级别的元素怎么可以放进入BFC呢？
-![question](../media/img/question.png)
+![question]({{ '/media/img/' | relative_url }}question.png)
 
 答案是，浏览器会生成一个"匿名盒(anonymous box)"来容纳这些inline元素
-![anonymous](../media/img/anonymous.png)
+![anonymous]({{ '/media/img/' | relative_url }}anonymous.png)
 
 你一定注意到了我提到的一个概念：inline级别，事实上差不多每一个盒子都有inline和block两个级别，看看这些display的值吧：
 

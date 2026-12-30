@@ -1,14 +1,16 @@
 <!DOCTYPE html>
-<html>
+<html lang="{{ site.lang }}">
 <head>
     {% include head.html %}
 </head>
 <body>
 <header class="post-nav">
-    <a href="/" class="brand">Fantasy</a>
-    <a href="/about" class="link">About</a>
-    <a href="/archive" class="link">Archive</a>
-    <a href="/categories" class="link">Category</a>
+    <a href="{{ '/' | relative_url }}" class="brand">Fantasy</a>
+    <nav class="nav-links">
+        <a href="{{ '/categories' | relative_url }}" class="link">Category</a>
+        <a href="{{ '/archive' | relative_url }}" class="link">Archive</a>
+        <a href="{{ '/about' | relative_url }}" class="link">About</a>
+    </nav>
 </header>
 <div class="page-content">
   <h1>{{ page.title }}</h1>

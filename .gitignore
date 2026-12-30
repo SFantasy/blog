@@ -1,6 +1,10 @@
 _site/
-media/css/.sass-cache/*
-.idea
+.jekyll-cache/
 .jekyll-metadata
-examples/sass
+.sass-cache/
+.bundle/
+vendor/
 node_modules/
+.idea/
+*.gem
+.DS_Store

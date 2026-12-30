@@ -1,0 +1,21 @@
+{
+  "name": "fantasy-blog",
+  "private": true,
+  "scripts": {
+    "css": "sass media/scss/fantasy_v2.scss:media/css/fantasy_v2.css --style=compressed --no-source-map && postcss media/css/fantasy_v2.css --use autoprefixer --no-map --replace",
+    "css:watch": "sass --watch media/scss/fantasy_v2.scss:media/css/fantasy_v2.css --style=compressed --no-source-map",
+    "build": "npm run css && bundle exec jekyll build",
+    "serve": "bundle exec jekyll serve --watch"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "postcss-cli": "^12.0.0",
+    "sass": "^2.3.0"
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

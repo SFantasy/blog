@@ -4,7 +4,7 @@ layout: page
 comments: true
 ---
 
-*[View in English](/about_en/)*
+*[View in English]({{ '/about_en/' | relative_url }})*
 
 欢迎访问我的博客。
 
